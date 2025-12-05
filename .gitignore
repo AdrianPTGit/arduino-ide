@@ -1,0 +1,30 @@
+# Archivos temporales de Arduino IDE
+*.tmp
+*.bak
+*.swp
+
+# Archivos de compilación / build
+build/
+*.elf
+*.hex
+*.bin
+*.eep
+*.map
+
+# Archivos generados por el IDE
+*.log
+*.o
+*.d
+*.dep
+
+# Archivos de configuración del IDE
+*.orig
+*.sublime-project
+*.sublime-workspace
+.vscode/
+.idea/
+*.code-workspace
+
+# Librerías descargadas por Library Manager (opcional)
+# Ignora si quieres mantener librerías propias en el repositorio
+libraries/
